@@ -32,9 +32,6 @@ def test_instructions(barcode):
         if instruction_works:
             return instruction
 
-def modify_instruction(instruction, chunk):
-    instruction_mod = [chunk[i] if val == '?' else val for i, val in enumerate(instruction)]
-
 mode = 'part2' # part1 or part2
 num_instructions = 0
 barcodes = []
